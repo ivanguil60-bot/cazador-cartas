@@ -1,31 +1,3 @@
-2026-11-23 00:23:44 OK 99 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-23 00:26:44 OK 101 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-23 00:29:43 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 00:32:44 OK 101 leídos, 2 nuevos, 2 evaluados, 0 avisos
-2026-11-23 00:35:44 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 00:38:44 OK 105 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-23 00:41:44 OK 106 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-23 00:44:44 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 00:48:00 OK 107 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 00:50:59 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 00:53:59 OK 107 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-23 00:57:01 OK 107 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-23 00:59:59 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:02:59 OK 109 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 01:06:00 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:08:59 OK 111 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 01:11:59 OK 110 leídos, 2 nuevos, 2 evaluados, 0 avisos
-2026-11-23 01:14:59 OK 110 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:17:59 OK 109 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-23 01:20:59 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:23:59 OK 109 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-23 01:26:59 OK 109 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 01:29:59 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:33:04 OK 109 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-23 01:35:58 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-23 01:39:21 OK 111 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 01:42:19 OK 109 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-23 01:45:22 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-11-23 01:48:19 OK 107 leídos, 4 nuevos, 4 evaluados, 0 avisos
 2026-11-23 01:51:18 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-11-23 01:54:17 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
@@ -2998,3 +2970,31 @@
 2026-11-28 22:25:30 ERROR evaluando w67vmmr4yy6x: HTTPError: HTTP Error 503: Service Unavailable
 2026-11-28 22:25:30 ERROR evaluando v6gpddk2326e: HTTPError: HTTP Error 503: Service Unavailable
 2026-11-28 22:26:31 OK 108 leídos, 16 nuevos, 12 evaluados, 0 avisos
+2026-11-28 22:28:41 ERROR evaluando v6gpddk2326e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 22:29:43 OK 108 leídos, 4 nuevos, 3 evaluados, 0 avisos
+2026-11-28 22:31:40 ERROR evaluando v6gpddk2326e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 22:32:41 OK 108 leídos, 8 nuevos, 7 evaluados, 0 avisos
+2026-11-28 22:34:39 ERROR evaluando v6gpddk2326e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 22:35:41 OK 108 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-11-28 22:37:40 ERROR evaluando v6gpddk2326e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 22:38:41 OK 103 leídos, 10 nuevos, 9 evaluados, 0 avisos
+2026-11-28 22:41:40 OK 105 leídos, 14 nuevos, 14 evaluados, 0 avisos
+2026-11-28 22:44:40 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-11-28 22:47:41 OK 106 leídos, 12 nuevos, 12 evaluados, 0 avisos
+2026-11-28 22:50:40 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-11-28 22:53:40 OK 106 leídos, 5 nuevos, 5 evaluados, 0 avisos
+2026-11-28 22:56:40 OK 106 leídos, 7 nuevos, 7 evaluados, 0 avisos
+2026-11-28 22:59:39 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-11-28 23:02:41 OK 106 leídos, 8 nuevos, 8 evaluados, 0 avisos
+2026-11-28 23:05:41 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-11-28 23:07:39 ERROR evaluando v6gpddkxwl6e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 23:08:41 OK 104 leídos, 12 nuevos, 11 evaluados, 0 avisos
+2026-11-28 23:10:39 ERROR evaluando v6gpddkxwl6e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 23:11:40 OK 108 leídos, 14 nuevos, 13 evaluados, 0 avisos
+2026-11-28 23:13:39 ERROR evaluando v6gpddkxwl6e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 23:14:41 OK 108 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-11-28 23:16:43 ERROR evaluando qzmmqqvlxozv: HTTPError: HTTP Error 503: Service Unavailable
+2026-11-28 23:16:43 ERROR evaluando 36e533oy3y6d: HTTPError: HTTP Error 503: Service Unavailable
+2026-11-28 23:16:43 ERROR evaluando 4z48wwr5mljy: HTTPError: HTTP Error 503: Service Unavailable
+2026-11-28 23:16:43 ERROR evaluando v6gpddkxwl6e: TypeError: bad operand type for unary +: 'str'
+2026-11-28 23:17:45 OK 110 leídos, 16 nuevos, 12 evaluados, 0 avisos
