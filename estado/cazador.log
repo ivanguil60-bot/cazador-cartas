@@ -1,21 +1,3 @@
-2026-11-26 02:40:19 OK 107 leídos, 4 nuevos, 3 evaluados, 0 avisos
-2026-11-26 02:42:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:43:20 OK 108 leídos, 3 nuevos, 2 evaluados, 0 avisos
-2026-11-26 02:45:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:46:20 OK 108 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-26 02:48:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:49:19 OK 108 leídos, 4 nuevos, 3 evaluados, 0 avisos
-2026-11-26 02:51:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:52:20 OK 108 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-26 02:54:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:55:20 OK 108 leídos, 3 nuevos, 2 evaluados, 0 avisos
-2026-11-26 02:57:08 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 02:58:19 OK 108 leídos, 2 nuevos, 1 evaluados, 0 avisos
-2026-11-26 03:00:09 ERROR evaluando 0j280vlwymjy: TypeError: bad operand type for unary +: 'str'
-2026-11-26 03:01:20 OK 108 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-26 03:04:28 OK 108 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-26 03:07:28 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 03:10:27 OK 107 leídos, 3 nuevos, 3 evaluados, 0 avisos
 2026-11-26 03:13:28 OK 108 leídos, 1 nuevos, 1 evaluados, 0 avisos
 2026-11-26 03:16:28 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-11-26 03:19:29 OK 108 leídos, 1 nuevos, 1 evaluados, 0 avisos
@@ -2998,3 +2980,21 @@
 2026-12-01 22:04:06 OK 106 leídos, 16 nuevos, 16 evaluados, 0 avisos
 2026-12-01 22:07:03 OK 108 leídos, 13 nuevos, 13 evaluados, 0 avisos
 2026-12-01 22:10:01 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:13:16 OK 108 leídos, 8 nuevos, 8 evaluados, 0 avisos
+2026-12-01 22:16:13 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:19:15 OK 108 leídos, 6 nuevos, 6 evaluados, 1 avisos
+2026-12-01 22:22:15 OK 108 leídos, 6 nuevos, 6 evaluados, 0 avisos
+2026-12-01 22:25:15 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:28:14 OK 102 leídos, 6 nuevos, 6 evaluados, 0 avisos
+2026-12-01 22:31:14 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:33:18 ERROR evaluando vjrelkv038zk: HTTPError: HTTP Error 503: Service Unavailable
+2026-12-01 22:34:14 OK 101 leídos, 9 nuevos, 8 evaluados, 0 avisos
+2026-12-01 22:37:14 OK 102 leídos, 12 nuevos, 12 evaluados, 0 avisos
+2026-12-01 22:40:14 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:43:16 OK 96 leídos, 6 nuevos, 6 evaluados, 0 avisos
+2026-12-01 22:46:14 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:49:16 OK 95 leídos, 9 nuevos, 9 evaluados, 0 avisos
+2026-12-01 22:52:17 OK 96 leídos, 13 nuevos, 13 evaluados, 0 avisos
+2026-12-01 22:55:14 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-01 22:58:15 OK 94 leídos, 10 nuevos, 10 evaluados, 0 avisos
+2026-12-01 23:01:14 OK 94 leídos, 0 nuevos, 0 evaluados, 0 avisos
