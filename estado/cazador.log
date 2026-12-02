@@ -1,20 +1,3 @@
-2026-11-26 10:54:24 OK 102 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-26 10:57:22 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:00:22 OK 103 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-26 11:03:23 OK 101 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-26 11:06:22 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:09:23 OK 103 leídos, 11 nuevos, 11 evaluados, 1 avisos
-2026-11-26 11:12:22 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:15:23 OK 99 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-26 11:18:22 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:21:25 OK 101 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-26 11:24:23 OK 100 leídos, 7 nuevos, 7 evaluados, 1 avisos
-2026-11-26 11:27:22 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:30:25 OK 98 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-26 11:33:23 OK 98 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-26 11:35:27 ERROR evaluando x6qq57000n6y: TypeError: bad operand type for unary +: 'str'
-2026-11-26 11:36:42 OK 98 leídos, 4 nuevos, 3 evaluados, 0 avisos
-2026-11-26 11:38:26 ERROR evaluando x6qq57000n6y: TypeError: bad operand type for unary +: 'str'
 2026-11-26 11:39:40 OK 97 leídos, 12 nuevos, 11 evaluados, 0 avisos
 2026-11-26 11:41:27 ERROR evaluando x6qq57000n6y: TypeError: bad operand type for unary +: 'str'
 2026-11-26 11:42:41 OK 97 leídos, 1 nuevos, 0 evaluados, 0 avisos
@@ -2998,3 +2981,20 @@
 2026-12-02 06:36:19 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-02 06:39:20 OK 102 leídos, 4 nuevos, 4 evaluados, 0 avisos
 2026-12-02 06:42:18 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 06:45:31 OK 102 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-02 06:48:31 OK 102 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-02 06:51:30 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 06:54:31 OK 99 leídos, 3 nuevos, 3 evaluados, 0 avisos
+2026-12-02 06:57:31 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:00:31 OK 98 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-02 07:03:31 OK 97 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-02 07:06:31 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:09:31 OK 97 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-02 07:12:30 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:15:31 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:18:31 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:21:30 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:24:31 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:27:32 OK 96 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-02 07:30:31 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-02 07:33:31 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
