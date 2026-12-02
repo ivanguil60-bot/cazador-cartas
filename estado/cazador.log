@@ -1,249 +1,3 @@
-2026-11-28 12:15:19 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:18:21 OK 106 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 12:21:18 OK 105 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 12:24:17 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:27:17 OK 105 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 12:30:18 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:33:21 OK 105 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-11-28 12:36:20 OK 102 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 12:39:18 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:42:19 OK 103 leídos, 15 nuevos, 15 evaluados, 0 avisos
-2026-11-28 12:45:17 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:48:18 OK 101 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-28 12:51:17 OK 104 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 12:54:17 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 12:57:18 OK 104 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 13:00:17 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:03:18 OK 104 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 13:06:28 OK 104 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 13:09:26 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:12:27 OK 101 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 13:15:28 OK 102 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 13:18:27 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:21:28 OK 102 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 13:24:27 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:27:27 OK 103 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 13:30:29 OK 104 leídos, 15 nuevos, 15 evaluados, 0 avisos
-2026-11-28 13:33:26 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:36:26 OK 103 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 13:39:27 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:42:28 OK 104 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 13:45:26 OK 104 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-11-28 13:48:27 OK 105 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 13:51:27 OK 105 leídos, 13 nuevos, 13 evaluados, 0 avisos
-2026-11-28 13:54:26 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 13:57:35 OK 101 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 14:00:33 OK 101 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 14:03:34 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:05:37 ERROR evaluando mzn3ry9ekgjn: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 14:06:34 OK 103 leídos, 12 nuevos, 11 evaluados, 0 avisos
-2026-11-28 14:09:33 OK 103 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 14:12:34 OK 104 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 14:15:35 OK 103 leídos, 3 nuevos, 3 evaluados, 1 avisos
-2026-11-28 14:18:33 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:21:34 OK 102 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 14:24:34 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:27:33 OK 100 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 14:30:33 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:33:35 OK 100 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 14:36:34 OK 101 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 14:39:34 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:42:35 OK 101 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 14:45:33 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:48:46 OK 96 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 14:51:46 OK 96 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-28 14:54:44 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 14:56:50 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 14:57:46 OK 95 leídos, 6 nuevos, 5 evaluados, 0 avisos
-2026-11-28 14:59:50 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:00:46 OK 92 leídos, 7 nuevos, 6 evaluados, 0 avisos
-2026-11-28 15:02:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:03:45 OK 92 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:05:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:06:45 OK 95 leídos, 11 nuevos, 10 evaluados, 0 avisos
-2026-11-28 15:08:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:09:45 OK 95 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:11:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:12:45 OK 96 leídos, 9 nuevos, 8 evaluados, 0 avisos
-2026-11-28 15:14:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:15:45 OK 95 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:17:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:18:45 OK 97 leídos, 9 nuevos, 8 evaluados, 0 avisos
-2026-11-28 15:20:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:21:46 OK 98 leídos, 12 nuevos, 11 evaluados, 0 avisos
-2026-11-28 15:23:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:24:45 OK 98 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:26:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:27:45 OK 101 leídos, 7 nuevos, 6 evaluados, 0 avisos
-2026-11-28 15:29:49 ERROR evaluando mzn3rr4n9yjn: TypeError: bad operand type for unary +: 'str'
-2026-11-28 15:30:45 OK 101 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:33:46 OK 98 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 15:36:45 OK 99 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-28 15:40:05 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:43:04 OK 103 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 15:46:07 OK 103 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 15:49:03 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:52:03 OK 102 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-28 15:55:03 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 15:58:28 OK 102 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-28 16:01:02 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:04:04 OK 102 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 16:07:04 OK 101 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 16:10:02 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:13:03 OK 100 leídos, 6 nuevos, 6 evaluados, 1 avisos
-2026-11-28 16:16:03 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:19:04 OK 99 leídos, 5 nuevos, 5 evaluados, 1 avisos
-2026-11-28 16:22:07 OK 102 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 16:25:03 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:28:03 OK 99 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 16:31:12 OK 99 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 16:34:12 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:37:11 OK 98 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 16:40:13 OK 100 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 16:43:11 OK 100 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 16:46:12 OK 100 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 16:49:12 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:52:12 OK 98 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 16:55:11 OK 98 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 16:58:12 OK 100 leídos, 9 nuevos, 9 evaluados, 1 avisos
-2026-11-28 17:01:13 OK 100 leídos, 7 nuevos, 7 evaluados, 1 avisos
-2026-11-28 17:04:12 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:07:13 OK 101 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-28 17:10:12 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:13:13 OK 101 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 17:16:13 OK 103 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 17:19:12 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:22:32 OK 103 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 17:25:30 OK 103 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 17:28:29 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:31:30 OK 104 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 17:34:30 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:37:30 OK 106 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 17:40:30 OK 106 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 17:43:30 OK 104 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 17:46:30 OK 103 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 17:49:30 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:52:30 OK 100 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 17:55:29 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 17:58:29 OK 102 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 18:01:30 OK 101 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 18:04:29 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:07:30 OK 100 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-11-28 18:10:29 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:13:46 OK 99 leídos, 13 nuevos, 13 evaluados, 0 avisos
-2026-11-28 18:16:43 OK 98 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 18:19:43 OK 98 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:22:43 OK 94 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-28 18:25:47 OK 94 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:28:42 OK 95 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 18:30:43 ERROR evaluando nz08nn4xre6o: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 18:31:44 OK 93 leídos, 12 nuevos, 11 evaluados, 1 avisos
-2026-11-28 18:34:45 OK 93 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 18:37:44 OK 93 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-11-28 18:40:44 OK 93 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:43:43 OK 93 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 18:46:44 OK 94 leídos, 13 nuevos, 13 evaluados, 0 avisos
-2026-11-28 18:49:44 OK 94 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:52:43 OK 94 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-28 18:55:44 OK 94 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 18:58:45 OK 95 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 19:01:43 OK 93 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 19:05:00 OK 92 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:08:00 OK 95 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 19:10:59 OK 95 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:14:01 OK 95 leídos, 9 nuevos, 9 evaluados, 1 avisos
-2026-11-28 19:17:00 OK 94 leídos, 13 nuevos, 13 evaluados, 0 avisos
-2026-11-28 19:20:00 OK 94 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:23:02 OK 93 leídos, 9 nuevos, 9 evaluados, 1 avisos
-2026-11-28 19:26:00 OK 93 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:29:04 OK 94 leídos, 12 nuevos, 12 evaluados, 1 avisos
-2026-11-28 19:30:57 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:32:07 OK 97 leídos, 12 nuevos, 11 evaluados, 0 avisos
-2026-11-28 19:33:55 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:35:02 OK 97 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:36:56 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:38:02 OK 97 leídos, 9 nuevos, 8 evaluados, 0 avisos
-2026-11-28 19:39:55 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:41:02 OK 97 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:42:58 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:44:03 OK 103 leídos, 16 nuevos, 15 evaluados, 0 avisos
-2026-11-28 19:45:59 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:47:05 OK 103 leídos, 9 nuevos, 8 evaluados, 0 avisos
-2026-11-28 19:48:55 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:50:02 OK 103 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:51:58 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:53:04 OK 105 leídos, 13 nuevos, 12 evaluados, 1 avisos
-2026-11-28 19:55:08 ERROR evaluando wzvgwwgpvqzl: TypeError: bad operand type for unary +: 'str'
-2026-11-28 19:56:15 OK 105 leídos, 1 nuevos, 0 evaluados, 0 avisos
-2026-11-28 19:59:21 OK 106 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 20:02:17 OK 105 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 20:05:15 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:07:09 ERROR evaluando x6qq55v2we6y: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:07:09 ERROR evaluando ejkmggpweyzx: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:07:09 ERROR evaluando 4z48ww03ovjy: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:07:10 ERROR evaluando pzpklld759j3: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:07:10 ERROR evaluando 0j2800ne3rjy: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:07:10 ERROR evaluando xzogyyxd22j9: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:08:17 OK 105 leídos, 20 nuevos, 14 evaluados, 0 avisos
-2026-11-28 20:10:08 ERROR evaluando qjwrxx2n3q6o: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:08 ERROR evaluando 8z88oo5l0oz3: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:08 ERROR evaluando 8z88oo5l9dz3: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:08 ERROR evaluando x6qq55v2we6y: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:09 ERROR evaluando ejkmggpweyzx: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:09 ERROR evaluando 4z48ww03ovjy: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:10 ERROR evaluando pzpklld759j3: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:10 ERROR evaluando 0j2800ne3rjy: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:10:10 ERROR evaluando xzogyyxd22j9: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:11:17 OK 103 leídos, 23 nuevos, 14 evaluados, 0 avisos
-2026-11-28 20:14:19 OK 103 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 20:17:14 OK 104 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-11-28 20:20:14 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:22:08 ERROR evaluando v6gpddo9d56e: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:22:08 ERROR evaluando qzmmqq7llozv: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:22:08 ERROR evaluando 36e5338lxq6d: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 20:23:16 OK 106 leídos, 14 nuevos, 11 evaluados, 0 avisos
-2026-11-28 20:26:23 OK 108 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-11-28 20:29:14 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:32:16 OK 108 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 20:35:15 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:38:15 OK 110 leídos, 8 nuevos, 8 evaluados, 0 avisos
-2026-11-28 20:41:15 OK 110 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:44:18 OK 110 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 20:47:22 OK 110 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 20:50:20 OK 110 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 20:53:21 OK 109 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-11-28 20:56:20 OK 109 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 20:59:20 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:02:21 OK 106 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 21:05:20 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:08:19 OK 105 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-11-28 21:11:19 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:14:20 OK 105 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-11-28 21:17:24 OK 102 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 21:20:19 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:23:21 OK 101 leídos, 11 nuevos, 11 evaluados, 0 avisos
-2026-11-28 21:26:19 OK 100 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-11-28 21:29:19 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:32:20 OK 100 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-11-28 21:35:20 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:38:31 OK 102 leídos, 13 nuevos, 13 evaluados, 1 avisos
-2026-11-28 21:41:30 OK 105 leídos, 27 nuevos, 27 evaluados, 0 avisos
-2026-11-28 21:44:29 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:47:32 OK 106 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-11-28 21:50:29 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 21:53:29 OK 106 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-11-28 21:56:29 OK 106 leídos, 23 nuevos, 23 evaluados, 0 avisos
-2026-11-28 21:59:29 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 22:02:29 OK 106 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-11-28 22:05:42 OK 106 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 22:08:30 OK 106 leídos, 27 nuevos, 27 evaluados, 0 avisos
-2026-11-28 22:11:30 OK 105 leídos, 17 nuevos, 17 evaluados, 0 avisos
-2026-11-28 22:14:29 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 22:17:30 OK 107 leídos, 20 nuevos, 20 evaluados, 0 avisos
-2026-11-28 22:20:29 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-11-28 22:23:30 OK 108 leídos, 12 nuevos, 12 evaluados, 0 avisos
-2026-11-28 22:25:30 ERROR evaluando nz08nn240v6o: HTTPError: HTTP Error 503: Service Unavailable
-2026-11-28 22:25:30 ERROR evaluando v6gpddkgx26e: HTTPError: HTTP Error 503: Service Unavailable
 2026-11-28 22:25:30 ERROR evaluando w67vmmr4yy6x: HTTPError: HTTP Error 503: Service Unavailable
 2026-11-28 22:25:30 ERROR evaluando v6gpddk2326e: HTTPError: HTTP Error 503: Service Unavailable
 2026-11-28 22:26:31 OK 108 leídos, 16 nuevos, 12 evaluados, 0 avisos
@@ -2998,3 +2752,249 @@
 2026-12-02 17:47:33 ERROR evaluando mzn39le10kjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 17:47:33 ERROR evaluando pj948yr7326e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 17:48:29 OK 107 leídos, 14 nuevos, 0 evaluados, 0 avisos
+2026-12-02 17:50:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:43 ERROR evaluando 3zlmog583njx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:43 ERROR evaluando wzvgxy3nwqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:43 ERROR evaluando nz087md0xd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:43 ERROR evaluando e65q4ye3wk6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:43 ERROR evaluando nz087mdvl36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando ejkm14r9wpzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando 3zlmog598qjx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando 4z48dvkvp8jy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando pj948yey2k6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando qjwrmy9e8w6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando e65q4yev8g6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando mzn39lp4dkjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando ejkm14d121zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando 8j383y20n8z9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando x6qqryn04q6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:50:44 ERROR evaluando 8z88y1rx58z3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:51:34 OK 107 leídos, 26 nuevos, 9 evaluados, 0 avisos
+2026-12-02 17:53:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando 3zlmog583njx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando wzvgxy3nwqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando nz087md0xd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando e65q4ye3wk6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando nz087mdvl36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando ejkm14r9wpzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando 3zlmog598qjx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando 4z48dvkvp8jy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:43 ERROR evaluando pj948yey2k6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando qjwrmy9e8w6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando e65q4yev8g6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando mzn39lp4dkjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando ejkm14d121zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando 8j383y20n8z9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando x6qqryn04q6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:53:44 ERROR evaluando 8z88y1rx58z3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:54:32 OK 107 leídos, 17 nuevos, 0 evaluados, 0 avisos
+2026-12-02 17:56:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:43 ERROR evaluando mzn39lp0wyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:43 ERROR evaluando v6gp84vem76e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:43 ERROR evaluando vjreldxo29zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando e65q4yep9m6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando wzvgxy3007zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando w67vqdexmw6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando 3zlmog5074jx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando mzn39lpw3gjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando 3zlmog583njx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando wzvgxy3nwqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando nz087md0xd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando e65q4ye3wk6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:44 ERROR evaluando nz087mdvl36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:45 ERROR evaluando ejkm14r9wpzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:45 ERROR evaluando 3zlmog598qjx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:45 ERROR evaluando 4z48dvkvp8jy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:56:45 ERROR evaluando pj948yey2k6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:57:34 OK 105 leídos, 30 nuevos, 12 evaluados, 0 avisos
+2026-12-02 17:59:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando nz087mdd0e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando vjreldxp09zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando mzn39lp0wyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando v6gp84vem76e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:43 ERROR evaluando vjreldxo29zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando e65q4yep9m6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando wzvgxy3007zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando w67vqdexmw6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando 3zlmog5074jx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando mzn39lpw3gjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando 3zlmog583njx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando wzvgxy3nwqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 17:59:44 ERROR evaluando nz087md0xd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:00:33 OK 104 leídos, 24 nuevos, 9 evaluados, 0 avisos
+2026-12-02 18:02:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando nz087mdd0e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando vjreldxp09zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando mzn39lp0wyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando v6gp84vem76e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:43 ERROR evaluando vjreldxo29zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando wzvgxy3007zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando w67vqdexmw6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando 3zlmog5074jx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando mzn39lpw3gjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando 3zlmog583njx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando wzvgxy3nwqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:02:44 ERROR evaluando nz087md0xd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:03:31 OK 104 leídos, 15 nuevos, 1 evaluados, 0 avisos
+2026-12-02 18:05:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando x6qqryw8ge6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando 36e5qwvkkk6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando pj948ye7xm6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando pzpkv97mglj3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando nz087mdlv36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando nz087mdd0e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:43 ERROR evaluando vjreldxp09zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:44 ERROR evaluando mzn39lp0wyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:44 ERROR evaluando v6gp84vem76e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:44 ERROR evaluando vjreldxo29zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:44 ERROR evaluando wzvgxy3007zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:05:44 ERROR evaluando w67vqdexmw6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:06:32 OK 106 leídos, 27 nuevos, 13 evaluados, 0 avisos
+2026-12-02 18:08:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando x6qqryw8ge6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando 36e5qwvkkk6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando pj948ye7xm6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando pzpkv97mglj3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando nz087mdlv36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando nz087mdd0e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:43 ERROR evaluando vjreldxp09zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:44 ERROR evaluando mzn39lp0wyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:44 ERROR evaluando v6gp84vem76e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:44 ERROR evaluando vjreldxo29zk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:44 ERROR evaluando wzvgxy3007zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:08:44 ERROR evaluando w67vqdexmw6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:09:32 OK 106 leídos, 14 nuevos, 0 evaluados, 0 avisos
+2026-12-02 18:11:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando nz087mdk2e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando 9jdwg7v9l96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando 4z48dvk9owjy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando x6qqryw8ge6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando 36e5qwvkkk6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando pj948ye7xm6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando pzpkv97mglj3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:11:43 ERROR evaluando nz087mdlv36o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:12:31 OK 105 leídos, 30 nuevos, 20 evaluados, 0 avisos
+2026-12-02 18:14:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando ejkm14rv29zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando mzn39lp5qyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando w67vqdewx56x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando nz087mdk2e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando 9jdwg7v9l96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando 4z48dvk9owjy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:43 ERROR evaluando x6qqryw8ge6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:14:44 ERROR evaluando 36e5qwvkkk6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:15:32 OK 106 leídos, 23 nuevos, 12 evaluados, 0 avisos
+2026-12-02 18:17:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando ejkm14rv29zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando mzn39lp5qyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando w67vqdewx56x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando nz087mdk2e6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando 9jdwg7v9l96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:43 ERROR evaluando 4z48dvk9owjy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:44 ERROR evaluando x6qqryw8ge6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:17:44 ERROR evaluando 36e5qwvkkk6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:18:32 OK 106 leídos, 11 nuevos, 0 evaluados, 0 avisos
+2026-12-02 18:20:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:43 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:44 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:44 ERROR evaluando ejkm14rv29zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:44 ERROR evaluando mzn39lp5qyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:20:44 ERROR evaluando w67vqdewx56x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:21:32 OK 107 leídos, 29 nuevos, 18 evaluados, 0 avisos
+2026-12-02 18:23:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:43 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:44 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:44 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:44 ERROR evaluando ejkm14rv29zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:44 ERROR evaluando mzn39lp5qyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:23:44 ERROR evaluando w67vqdewx56x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:24:32 OK 108 leídos, 23 nuevos, 8 evaluados, 0 avisos
+2026-12-02 18:26:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:43 ERROR evaluando xzoge8dyg4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando ejkm14rv29zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando mzn39lp5qyjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:26:44 ERROR evaluando w67vqdewx56x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:27:33 OK 108 leídos, 15 nuevos, 0 evaluados, 0 avisos
+2026-12-02 18:29:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando ejkm14wplrzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:43 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:44 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:44 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:44 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:29:44 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:30:32 OK 105 leídos, 19 nuevos, 7 evaluados, 0 avisos
+2026-12-02 18:32:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando ejkm14wplrzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:43 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:44 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:44 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:44 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:32:44 ERROR evaluando wzyrdn9m3265: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:33:32 OK 105 leídos, 12 nuevos, 0 evaluados, 0 avisos
+2026-12-02 18:35:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando wzyrdnv9pe65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando ejkm14wplrzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:43 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:44 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:44 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:44 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:44 ERROR evaluando wzvgxyv91dzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:35:44 ERROR evaluando 9jdwg74dnl6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:36:33 OK 109 leídos, 28 nuevos, 16 evaluados, 0 avisos
+2026-12-02 18:38:43 ERROR evaluando v6gp84vnon6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando wzyrdnv0ke65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando wzyrdnv9pe65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando ejkm14wplrzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando wzyrdnv70x65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando qjwrmyvd2q6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando mzn39lmv22jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando wzyrdnv7ep65: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando w67vqd9ddy6x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando 8z88y19qdlz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:38:43 ERROR evaluando 9jdwg74xw96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
+2026-12-02 18:39:31 OK 106 leídos, 22 nuevos, 11 evaluados, 0 avisos
