@@ -1,37 +1,3 @@
-2026-12-02 12:31:47 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 12:34:47 OK 101 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-12-02 12:37:01 ERROR evaluando mzn39lg07kjn: HTTPError: HTTP Error 503: Service Unavailable
-2026-12-02 12:37:47 OK 103 leídos, 8 nuevos, 7 evaluados, 0 avisos
-2026-12-02 12:40:47 OK 103 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-12-02 12:44:07 OK 101 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-12-02 12:47:10 OK 102 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-12-02 12:50:06 OK 102 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-12-02 12:53:07 OK 103 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-12-02 12:56:06 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 12:59:06 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:02:06 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:05:11 OK 102 leídos, 22 nuevos, 22 evaluados, 0 avisos
-2026-12-02 13:08:06 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:11:12 OK 103 leídos, 14 nuevos, 14 evaluados, 0 avisos
-2026-12-02 13:14:06 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:17:08 OK 100 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-12-02 13:20:07 OK 100 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-12-02 13:23:06 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:26:08 OK 102 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-12-02 13:29:07 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:32:09 OK 103 leídos, 15 nuevos, 15 evaluados, 0 avisos
-2026-12-02 13:35:29 OK 104 leídos, 9 nuevos, 9 evaluados, 0 avisos
-2026-12-02 13:38:24 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:41:25 OK 103 leídos, 10 nuevos, 10 evaluados, 0 avisos
-2026-12-02 13:44:25 OK 104 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-12-02 13:47:24 OK 103 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-12-02 13:50:25 OK 102 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-12-02 13:53:24 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 13:56:26 OK 104 leídos, 18 nuevos, 18 evaluados, 0 avisos
-2026-12-02 13:59:30 OK 104 leídos, 15 nuevos, 15 evaluados, 0 avisos
-2026-12-02 14:02:24 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-02 14:05:24 OK 102 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-12-02 14:08:25 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-02 14:11:30 OK 105 leídos, 5 nuevos, 5 evaluados, 2 avisos
 2026-12-02 14:14:27 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-02 14:17:26 OK 104 leídos, 7 nuevos, 7 evaluados, 0 avisos
@@ -2998,3 +2964,37 @@
 2026-12-04 02:12:05 OK 89 leídos, 2 nuevos, 1 evaluados, 0 avisos
 2026-12-04 02:14:20 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
 2026-12-04 02:15:04 OK 91 leídos, 6 nuevos, 5 evaluados, 0 avisos
+2026-12-04 02:21:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:22:31 OK 91 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:24:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:25:30 OK 92 leídos, 4 nuevos, 3 evaluados, 0 avisos
+2026-12-04 02:27:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:28:30 OK 92 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:30:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:31:31 OK 92 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:33:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:34:29 OK 92 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:36:45 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:37:33 OK 95 leídos, 5 nuevos, 4 evaluados, 0 avisos
+2026-12-04 02:39:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:40:31 OK 100 leídos, 6 nuevos, 5 evaluados, 0 avisos
+2026-12-04 02:42:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:43:29 OK 100 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:45:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:46:30 OK 100 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:48:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:49:30 OK 100 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:51:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:52:29 OK 100 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 02:54:43 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:55:31 OK 102 leídos, 3 nuevos, 2 evaluados, 0 avisos
+2026-12-04 02:57:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 02:58:30 OK 102 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 03:00:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 03:01:29 OK 102 leídos, 2 nuevos, 1 evaluados, 0 avisos
+2026-12-04 03:03:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 03:04:30 OK 102 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-04 03:06:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 03:07:33 OK 103 leídos, 2 nuevos, 1 evaluados, 0 avisos
+2026-12-04 03:09:42 ERROR evaluando qzmm23lgdozv: TypeError: bad operand type for unary +: 'str'
+2026-12-04 03:10:29 OK 103 leídos, 1 nuevos, 0 evaluados, 0 avisos
