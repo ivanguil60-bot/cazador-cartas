@@ -1,28 +1,3 @@
-2026-12-02 17:23:31 ERROR evaluando xzoge8dv95j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:23:31 ERROR evaluando xzoge8dk34j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:23:31 ERROR evaluando ejkm145lg1zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:23:32 ERROR evaluando pj948yv2826e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:24:27 OK 96 leídos, 7 nuevos, 0 evaluados, 0 avisos
-2026-12-02 17:26:30 ERROR evaluando w67vqdrl986x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando v6gp84k38m6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando vjreldp1pwzk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando 8j383y2p77z9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando e65q4yr30k6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando xzoge8dv95j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:31 ERROR evaluando xzoge8dk34j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:26:32 ERROR evaluando ejkm145lg1zx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:27:27 OK 99 leídos, 15 nuevos, 7 evaluados, 0 avisos
-2026-12-02 17:29:31 ERROR evaluando mzn39le10kjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:31 ERROR evaluando pj948yr7326e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:31 ERROR evaluando w67vqdrl986x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:31 ERROR evaluando v6gp84k38m6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:32 ERROR evaluando vjreldp1pwzk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:32 ERROR evaluando 8j383y2p77z9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:32 ERROR evaluando e65q4yr30k6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:29:32 ERROR evaluando xzoge8dv95j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:30:29 OK 104 leídos, 16 nuevos, 8 evaluados, 0 avisos
-2026-12-02 17:32:30 ERROR evaluando mzn39le10kjn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 17:32:31 ERROR evaluando pj948yr7326e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 17:32:31 ERROR evaluando w67vqdrl986x: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 17:32:31 ERROR evaluando v6gp84k38m6e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 17:32:31 ERROR evaluando vjreldp1pwzk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
@@ -2998,3 +2973,28 @@
 2026-12-05 14:04:52 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-05 14:07:53 OK 98 leídos, 9 nuevos, 9 evaluados, 1 avisos
 2026-12-05 14:10:55 OK 100 leídos, 14 nuevos, 14 evaluados, 0 avisos
+2026-12-05 14:14:10 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:17:12 OK 100 leídos, 19 nuevos, 19 evaluados, 0 avisos
+2026-12-05 14:20:08 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:23:10 OK 98 leídos, 6 nuevos, 6 evaluados, 0 avisos
+2026-12-05 14:26:08 OK 97 leídos, 15 nuevos, 15 evaluados, 0 avisos
+2026-12-05 14:29:08 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:32:12 OK 97 leídos, 20 nuevos, 20 evaluados, 0 avisos
+2026-12-05 14:35:08 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:37:28 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:38:14 OK 96 leídos, 10 nuevos, 9 evaluados, 0 avisos
+2026-12-05 14:40:25 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:41:10 OK 94 leídos, 13 nuevos, 12 evaluados, 0 avisos
+2026-12-05 14:43:23 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:44:09 OK 94 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:46:25 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:47:11 OK 96 leídos, 10 nuevos, 9 evaluados, 0 avisos
+2026-12-05 14:49:23 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:50:09 OK 96 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-05 14:52:28 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:53:14 OK 99 leídos, 13 nuevos, 12 evaluados, 0 avisos
+2026-12-05 14:55:25 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:56:10 OK 101 leídos, 14 nuevos, 13 evaluados, 0 avisos
+2026-12-05 14:58:23 ERROR evaluando v6gp8g75ln6e: TypeError: bad operand type for unary +: 'str'
+2026-12-05 14:59:08 OK 101 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-05 15:02:10 OK 104 leídos, 14 nuevos, 14 evaluados, 0 avisos
