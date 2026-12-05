@@ -1,20 +1,3 @@
-2026-12-02 16:44:16 ERROR evaluando wzvgxyqdqqzl: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:16 ERROR evaluando xzoge87wk4j9: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:16 ERROR evaluando 9jdwg7evol6k: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:16 ERROR evaluando vjreld1xwlzk: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:16 ERROR evaluando pzpkv9w5okj3: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando 8z88y12w31z3: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando mzn39l0vn7jn: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando pj948yvge26e: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando nzxe35q5ee62: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando p618xoqoy5z5: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando 4z48dvqo4vjy: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando x6qqry4ren6y: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:44:17 ERROR evaluando 8j383y53elz9: URLError: <urlopen error [Errno 101] Network is unreachable>
-2026-12-02 16:45:11 OK 101 leídos, 19 nuevos, 4 evaluados, 0 avisos
-2026-12-02 16:47:16 ERROR evaluando 9jdwg7nrg96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:47:16 ERROR evaluando 36e5qwervv6d: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:47:17 ERROR evaluando wzvgxyqdqqzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:47:17 ERROR evaluando xzoge87wk4j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:47:17 ERROR evaluando 9jdwg7evol6k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:47:17 ERROR evaluando vjreld1xwlzk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
@@ -2998,3 +2981,20 @@
 2026-12-05 05:32:43 OK 92 leídos, 2 nuevos, 2 evaluados, 0 avisos
 2026-12-05 05:35:44 OK 92 leídos, 3 nuevos, 3 evaluados, 0 avisos
 2026-12-05 05:38:45 OK 92 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 05:41:53 OK 90 leídos, 4 nuevos, 4 evaluados, 0 avisos
+2026-12-05 05:44:52 OK 90 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 05:47:52 OK 89 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-05 05:50:52 OK 88 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-05 05:53:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 05:56:52 OK 88 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 05:59:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 06:02:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 06:05:52 OK 88 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 06:08:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 06:11:52 OK 88 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 06:14:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 06:17:52 OK 88 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 06:20:52 OK 88 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 06:23:53 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 06:26:52 OK 88 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-05 06:29:52 OK 88 leídos, 0 nuevos, 0 evaluados, 0 avisos
