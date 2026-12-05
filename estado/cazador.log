@@ -1,20 +1,3 @@
-2026-12-02 16:32:17 ERROR evaluando p618xoqoy5z5: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:17 ERROR evaluando 4z48dvqo4vjy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:17 ERROR evaluando x6qqry4ren6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:18 ERROR evaluando 8j383y53elz9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:18 ERROR evaluando 3zlmogkly2jx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:18 ERROR evaluando 8j383y5nxlz9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:32:18 ERROR evaluando nz087mwpev6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:33:12 OK 102 leídos, 11 nuevos, 0 evaluados, 0 avisos
-2026-12-02 16:35:16 ERROR evaluando 9jdwg7nrg96k: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:16 ERROR evaluando 8z88y12w31z3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando mzn39l0vn7jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando pj948yvge26e: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando nzxe35q5ee62: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando p618xoqoy5z5: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando 4z48dvqo4vjy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:17 ERROR evaluando x6qqry4ren6y: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 16:35:18 ERROR evaluando 8j383y53elz9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:35:18 ERROR evaluando 3zlmogkly2jx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:35:18 ERROR evaluando 8j383y5nxlz9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 16:35:18 ERROR evaluando nz087mwpev6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
@@ -2998,3 +2981,20 @@
 2026-12-05 02:59:02 OK 103 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-05 03:02:01 OK 101 leídos, 4 nuevos, 4 evaluados, 0 avisos
 2026-12-05 03:05:02 OK 102 leídos, 6 nuevos, 6 evaluados, 0 avisos
+2026-12-05 03:08:16 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:11:15 OK 101 leídos, 4 nuevos, 4 evaluados, 0 avisos
+2026-12-05 03:14:15 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:17:15 OK 100 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 03:20:15 OK 99 leídos, 4 nuevos, 4 evaluados, 0 avisos
+2026-12-05 03:23:15 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:26:16 OK 100 leídos, 7 nuevos, 7 evaluados, 0 avisos
+2026-12-05 03:29:14 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:32:15 OK 100 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 03:35:15 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:38:15 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:41:14 OK 100 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-05 03:44:15 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:47:15 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:50:15 OK 99 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-05 03:53:15 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-05 03:56:15 OK 99 leídos, 1 nuevos, 1 evaluados, 0 avisos
