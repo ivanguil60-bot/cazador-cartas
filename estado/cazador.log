@@ -1,26 +1,3 @@
-2026-12-02 19:54:12 ERROR evaluando mzn39lxve0jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:54:12 ERROR evaluando wzvgxy5lqrzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:54:12 ERROR evaluando nz087mlmyd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:54:59 OK 99 leídos, 17 nuevos, 10 evaluados, 0 avisos
-2026-12-02 19:57:12 ERROR evaluando 8z88y1l98dz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando xzoge81gq5j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando wzvgxy5401zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando vjreld3r4lzk: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando mzn39lxve0jn: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando wzvgxy5lqrzl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:57:12 ERROR evaluando nz087mlmyd6o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 19:58:01 OK 99 leídos, 7 nuevos, 0 evaluados, 0 avisos
-2026-12-02 20:00:12 ERROR evaluando 0j28mylxdejy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:00:12 ERROR evaluando ejkm140oeqzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:00:12 ERROR evaluando e65q4ylo826o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:00:12 ERROR evaluando 8z88y1l98dz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:00:12 ERROR evaluando xzoge81gq5j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:00:12 ERROR evaluando wzvgxy5401zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:01:01 OK 99 leídos, 20 nuevos, 14 evaluados, 0 avisos
-2026-12-02 20:03:11 ERROR evaluando 0j28mylxdejy: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:03:12 ERROR evaluando ejkm140oeqzx: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:03:12 ERROR evaluando e65q4ylo826o: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-2026-12-02 20:03:12 ERROR evaluando 8z88y1l98dz3: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 20:03:12 ERROR evaluando xzoge81gq5j9: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 20:03:12 ERROR evaluando wzvgxy5401zl: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-02 20:04:00 OK 99 leídos, 6 nuevos, 0 evaluados, 0 avisos
@@ -2998,3 +2975,26 @@
 2026-12-06 19:09:23 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-06 19:11:38 ERROR evaluando ejkm1m0vnqzx: TypeError: bad operand type for unary +: 'str'
 2026-12-06 19:12:25 OK 96 leídos, 8 nuevos, 7 evaluados, 0 avisos
+2026-12-06 19:14:49 ERROR evaluando ejkm1m0vnqzx: TypeError: bad operand type for unary +: 'str'
+2026-12-06 19:15:36 OK 96 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:17:48 ERROR evaluando 4z48d84orwjy: HTTPError: HTTP Error 503: Service Unavailable
+2026-12-06 19:17:48 ERROR evaluando 9jdwgwqdml6k: HTTPError: HTTP Error 503: Service Unavailable
+2026-12-06 19:17:49 ERROR evaluando ejkm1m0vnqzx: TypeError: bad operand type for unary +: 'str'
+2026-12-06 19:18:36 OK 99 leídos, 14 nuevos, 11 evaluados, 0 avisos
+2026-12-06 19:20:50 ERROR evaluando ejkm1m0vnqzx: TypeError: bad operand type for unary +: 'str'
+2026-12-06 19:21:36 OK 98 leídos, 18 nuevos, 17 evaluados, 0 avisos
+2026-12-06 19:23:49 ERROR evaluando ejkm1m0vnqzx: TypeError: bad operand type for unary +: 'str'
+2026-12-06 19:24:35 OK 97 leídos, 1 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:27:38 OK 92 leídos, 21 nuevos, 21 evaluados, 1 avisos
+2026-12-06 19:30:34 OK 92 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:33:38 OK 90 leídos, 22 nuevos, 22 evaluados, 0 avisos
+2026-12-06 19:36:37 OK 90 leídos, 17 nuevos, 17 evaluados, 0 avisos
+2026-12-06 19:39:34 OK 90 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:42:36 OK 97 leídos, 17 nuevos, 17 evaluados, 0 avisos
+2026-12-06 19:45:35 OK 102 leídos, 15 nuevos, 15 evaluados, 1 avisos
+2026-12-06 19:48:35 OK 102 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:51:36 OK 107 leídos, 16 nuevos, 16 evaluados, 0 avisos
+2026-12-06 19:54:35 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-06 19:57:35 OK 108 leídos, 9 nuevos, 9 evaluados, 0 avisos
+2026-12-06 20:00:35 OK 108 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-06 20:03:37 OK 107 leídos, 18 nuevos, 18 evaluados, 0 avisos
