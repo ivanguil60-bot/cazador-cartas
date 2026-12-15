@@ -1,20 +1,3 @@
-2026-12-09 03:14:03 OK 111 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:17:03 OK 111 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-12-09 03:20:02 OK 111 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:23:03 OK 111 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-12-09 03:26:03 OK 111 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:29:03 OK 110 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-12-09 03:32:03 OK 110 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-12-09 03:35:03 OK 110 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:38:21 OK 110 leídos, 1 nuevos, 1 evaluados, 0 avisos
-2026-12-09 03:41:18 OK 110 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:44:21 OK 111 leídos, 2 nuevos, 2 evaluados, 0 avisos
-2026-12-09 03:47:18 OK 111 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-12-09 03:50:18 OK 111 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:53:18 OK 112 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-12-09 03:56:20 OK 112 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-09 03:59:21 OK 112 leídos, 4 nuevos, 4 evaluados, 0 avisos
-2026-12-09 04:02:20 OK 112 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-09 04:05:21 OK 112 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-09 04:08:19 OK 113 leídos, 7 nuevos, 7 evaluados, 0 avisos
 2026-12-09 04:11:20 OK 113 leídos, 0 nuevos, 0 evaluados, 0 avisos
@@ -2998,3 +2981,20 @@
 2026-12-15 07:59:30 ERROR leyendo datos (15 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-15 08:02:30 ERROR leyendo datos (16 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-15 08:05:30 ERROR leyendo datos (17 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:08:41 ERROR leyendo datos (18 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:11:41 ERROR leyendo datos (19 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:14:41 ERROR leyendo datos (20 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:17:41 ERROR leyendo datos (21 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:20:41 ERROR leyendo datos (22 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:23:41 ERROR leyendo datos (23 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:26:41 ERROR leyendo datos (24 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:29:41 ERROR leyendo datos (25 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:32:41 ERROR leyendo datos (26 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:35:41 ERROR leyendo datos (27 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:38:41 ERROR leyendo datos (28 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:41:41 ERROR leyendo datos (29 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:44:41 ERROR leyendo datos (30 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:47:41 ERROR leyendo datos (31 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:50:41 ERROR leyendo datos (32 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:53:41 ERROR leyendo datos (33 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-15 08:56:41 ERROR leyendo datos (34 seguidos): HTTPError: HTTP Error 403: Forbidden
