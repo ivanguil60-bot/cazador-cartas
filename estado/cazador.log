@@ -1,20 +1,3 @@
-2026-12-23 09:11:09 ERROR leyendo datos (84 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 09:14:09 ERROR leyendo datos (85 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 09:18:24 OK 99 leídos, 75 nuevos, 75 evaluados, 0 avisos
-2026-12-23 09:21:12 OK 99 leídos, 5 nuevos, 5 evaluados, 1 avisos
-2026-12-23 09:24:11 OK 101 leídos, 3 nuevos, 3 evaluados, 0 avisos
-2026-12-23 09:27:11 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-23 09:30:11 OK 101 leídos, 2 nuevos, 2 evaluados, 0 avisos
-2026-12-23 09:33:11 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-23 09:36:15 OK 101 leídos, 7 nuevos, 7 evaluados, 0 avisos
-2026-12-23 09:39:11 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-23 09:42:13 OK 103 leídos, 5 nuevos, 5 evaluados, 0 avisos
-2026-12-23 09:45:12 OK 104 leídos, 6 nuevos, 6 evaluados, 0 avisos
-2026-12-23 09:48:11 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-23 09:51:12 OK 104 leídos, 15 nuevos, 15 evaluados, 0 avisos
-2026-12-23 09:54:11 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
-2026-12-23 09:56:39 ERROR evaluando 8j3833xpn1z9: TypeError: bad operand type for unary +: 'str'
-2026-12-23 09:57:14 OK 105 leídos, 7 nuevos, 6 evaluados, 0 avisos
 2026-12-23 09:59:39 ERROR evaluando vjrell9p7lzk: TypeError: bad operand type for unary +: 'str'
 2026-12-23 09:59:39 ERROR evaluando ejkm1195vpzx: TypeError: bad operand type for unary +: 'str'
 2026-12-23 09:59:40 ERROR evaluando 8j3833xpn1z9: TypeError: bad operand type for unary +: 'str'
@@ -2998,3 +2981,20 @@
 2026-12-29 17:17:13 ERROR leyendo datos (32 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-29 17:20:13 ERROR leyendo datos (33 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-29 17:23:13 ERROR leyendo datos (34 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:26:31 ERROR leyendo datos (35 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:29:31 ERROR leyendo datos (36 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:32:31 ERROR leyendo datos (37 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:35:31 ERROR leyendo datos (38 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:38:31 ERROR leyendo datos (39 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:41:31 ERROR leyendo datos (40 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:44:31 ERROR leyendo datos (41 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:47:31 ERROR leyendo datos (42 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:50:31 ERROR leyendo datos (43 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:53:31 ERROR leyendo datos (44 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:56:31 ERROR leyendo datos (45 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 17:59:31 ERROR leyendo datos (46 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 18:02:31 ERROR leyendo datos (47 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 18:05:31 ERROR leyendo datos (48 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 18:08:31 ERROR leyendo datos (49 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 18:11:31 ERROR leyendo datos (50 seguidos): HTTPError: HTTP Error 403: Forbidden
+2026-12-29 18:14:31 ERROR leyendo datos (51 seguidos): HTTPError: HTTP Error 403: Forbidden
