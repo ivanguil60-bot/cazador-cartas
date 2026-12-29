@@ -1,20 +1,3 @@
-2026-12-23 12:57:35 ERROR leyendo datos (57 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:00:35 ERROR leyendo datos (58 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:03:35 ERROR leyendo datos (59 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:06:35 ERROR leyendo datos (60 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:09:35 ERROR leyendo datos (61 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:12:35 ERROR leyendo datos (62 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:15:35 ERROR leyendo datos (63 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:18:35 ERROR leyendo datos (64 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:21:35 ERROR leyendo datos (65 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:24:35 ERROR leyendo datos (66 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:27:35 ERROR leyendo datos (67 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:30:35 ERROR leyendo datos (68 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:33:53 ERROR leyendo datos (69 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:36:53 ERROR leyendo datos (70 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:39:53 ERROR leyendo datos (71 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:42:53 ERROR leyendo datos (72 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-23 13:45:53 ERROR leyendo datos (73 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-23 13:48:53 ERROR leyendo datos (74 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-23 13:51:53 ERROR leyendo datos (75 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-23 13:54:53 ERROR leyendo datos (76 seguidos): HTTPError: HTTP Error 403: Forbidden
@@ -2998,3 +2981,20 @@
 2026-12-29 21:34:18 OK 95 leídos, 10 nuevos, 10 evaluados, 0 avisos
 2026-12-29 21:37:26 OK 99 leídos, 13 nuevos, 13 evaluados, 0 avisos
 2026-12-29 21:40:18 OK 98 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 21:43:58 OK 104 leídos, 13 nuevos, 13 evaluados, 0 avisos
+2026-12-29 21:46:46 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 21:49:51 OK 102 leídos, 16 nuevos, 16 evaluados, 0 avisos
+2026-12-29 21:52:51 OK 102 leídos, 17 nuevos, 17 evaluados, 0 avisos
+2026-12-29 21:55:46 OK 98 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 21:58:45 OK 105 leídos, 7 nuevos, 7 evaluados, 0 avisos
+2026-12-29 22:01:46 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 22:04:46 OK 107 leídos, 17 nuevos, 17 evaluados, 0 avisos
+2026-12-29 22:07:46 OK 109 leídos, 15 nuevos, 15 evaluados, 0 avisos
+2026-12-29 22:10:46 OK 109 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 22:13:47 OK 107 leídos, 15 nuevos, 15 evaluados, 0 avisos
+2026-12-29 22:16:46 OK 107 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 22:19:51 OK 105 leídos, 18 nuevos, 18 evaluados, 0 avisos
+2026-12-29 22:22:47 OK 104 leídos, 8 nuevos, 8 evaluados, 0 avisos
+2026-12-29 22:25:46 OK 104 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-29 22:28:53 OK 105 leídos, 11 nuevos, 11 evaluados, 0 avisos
+2026-12-29 22:31:45 OK 105 leídos, 0 nuevos, 0 evaluados, 0 avisos
