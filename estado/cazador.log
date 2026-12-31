@@ -1,20 +1,3 @@
-2026-12-24 18:04:23 ERROR leyendo datos (313 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:07:23 ERROR leyendo datos (314 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:10:23 ERROR leyendo datos (315 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:13:23 ERROR leyendo datos (316 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:16:23 ERROR leyendo datos (317 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:19:23 ERROR leyendo datos (318 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:22:23 ERROR leyendo datos (319 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:25:23 ERROR leyendo datos (320 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:28:23 ERROR leyendo datos (321 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:31:23 ERROR leyendo datos (322 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:34:23 ERROR leyendo datos (323 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:37:38 ERROR leyendo datos (324 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:40:38 ERROR leyendo datos (325 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:43:38 ERROR leyendo datos (326 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:46:38 ERROR leyendo datos (327 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:49:38 ERROR leyendo datos (328 seguidos): HTTPError: HTTP Error 403: Forbidden
-2026-12-24 18:52:38 ERROR leyendo datos (329 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-24 18:55:38 ERROR leyendo datos (330 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-24 18:58:38 ERROR leyendo datos (331 seguidos): HTTPError: HTTP Error 403: Forbidden
 2026-12-24 19:01:38 ERROR leyendo datos (332 seguidos): HTTPError: HTTP Error 403: Forbidden
@@ -2998,3 +2981,20 @@
 2026-12-31 02:37:39 OK 95 leídos, 0 nuevos, 0 evaluados, 0 avisos
 2026-12-31 02:40:39 OK 96 leídos, 2 nuevos, 2 evaluados, 0 avisos
 2026-12-31 02:43:39 OK 96 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-31 02:47:17 OK 96 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 02:50:16 OK 97 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-31 02:53:16 OK 97 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 02:56:16 OK 97 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-31 02:59:16 OK 99 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-31 03:02:16 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:05:16 OK 101 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-31 03:08:16 OK 101 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:11:16 OK 99 leídos, 4 nuevos, 4 evaluados, 0 avisos
+2026-12-31 03:14:16 OK 100 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-31 03:17:15 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:20:16 OK 99 leídos, 1 nuevos, 1 evaluados, 0 avisos
+2026-12-31 03:23:16 OK 99 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:26:16 OK 100 leídos, 2 nuevos, 2 evaluados, 0 avisos
+2026-12-31 03:29:16 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:32:16 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
+2026-12-31 03:35:16 OK 100 leídos, 0 nuevos, 0 evaluados, 0 avisos
